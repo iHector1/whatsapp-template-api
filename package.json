@@ -1,0 +1,19 @@
+{
+  "name": "whatsapp-template-api",
+  "version": "1.0.0",
+  "description": "API para enviar mensajes de plantillas de WhatsApp (Cloud API) con arquitectura extensible",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iHector1/whatsapp-template-api.git"
+  },
+  "author": "hector-gonzalez",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/iHector1/whatsapp-template-api/issues"
+  },
+  "homepage": "https://github.com/iHector1/whatsapp-template-api#readme"
+}
